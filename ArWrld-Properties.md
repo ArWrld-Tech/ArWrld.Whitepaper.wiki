@@ -16,43 +16,43 @@ At face value, property metadata may not appear to be human readable. Properties
 ### Example Payload
 
 {
- "geojson":"{
-  "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "properties": {},
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
+  "geojson": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {},
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
             [
-              -77.03943729400635,
-              38.9002179997498
-            ],
-            [
-              -77.03945875167847,
-              38.89215181113758
-            ],
-            [
-              -77.0336651802063,
-              38.89211840886598
-            ],
-            [
-              -77.03362226486205,
-              38.9002179997498
-            ],
-            [
-              -77.03943729400635,
-              38.9002179997498
+              [
+                -77.03943729400635,
+                38.9002179997498
+              ],
+              [
+                -77.03945875167847,
+                38.89215181113758
+              ],
+              [
+                -77.0336651802063,
+                38.89211840886598
+              ],
+              [
+                -77.03362226486205,
+                38.9002179997498
+              ],
+              [
+                -77.03943729400635,
+                38.9002179997498
+              ]
             ]
           ]
-        ]
+        }
       }
-    }
-  ]
-}",
- "olc" : "VXW7+C9"
+    ]
+  },
+  "olc": "VXW7+C9"
 }
 
 ## References
