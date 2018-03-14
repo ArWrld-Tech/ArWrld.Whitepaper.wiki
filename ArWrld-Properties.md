@@ -14,7 +14,7 @@ At face value, property metadata may not appear to be human readable. Properties
 
 
 ### Example Payload
-`
+```json
 {
   "geojson": {
     "type": "FeatureCollection",
@@ -54,7 +54,7 @@ At face value, property metadata may not appear to be human readable. Properties
   },
   "olc": "VXW7+C9"
 }
-`
+```
 ## References
 [GeoJson](http://geojson.org/)
 
