@@ -10,9 +10,6 @@ Photos will be able to be placed on vertical planes.
 ### Videos
 Videos (powered via Youtube) will be able to be placed on vertical planes.
 
-### Face filters
-Users will have the option of interacting with your face filters while within the boundaries of your property. 
-
 ### Banner Ads
 Banner ads will be able to be placed on vertical or horizontal planes. These banner ads will be powered via the ArWrld marketplace. 
 
